@@ -82,16 +82,16 @@ christian;grimm_036;the white snake;jacobs_036;the magpie's nest;0.0;0.5;both;
 christian;grimm_038;the queen bee;jacobs_018;the story of the three bears;0.0;0.5;both;
 christian;grimm_051;the water of life;jacobs_042;master of all masters;0.0;0.5;both;
 christian;grimm_055;the seven ravens;jacobs_037;kate crackernuts;0.0;0.5;both;
-muslim;kunos_a_002;the three orange-peris;kunos_b_004;The Three Orange Peris;1.0;1.0;a;repeated story
-muslim;kunos_a_003;the rose-beauty;kunos_b_005;The Rose-Beauty;1.0;1.0;a;repeated story
-muslim;kunos_a_009;the magic turban, the magic whip, and the magic carpet;kunos_b_012;The Magic Turban, the Magic Whip and the Magic Carpet;1.0;1.0;a;repeated story
-muslim;kunos_a_011;the crow-peri;kunos_b_016;The Crow-Peri;1.0;1.0;a;repeated story
-muslim;kunos_a_012;the forty princes and the seven-headed dragon;kunos_b_017;The Forty Princes and the Seven-headed Dragon;1.0;1.0;a;repeated story
+muslim;kunos_a_002;the three orange-peris;kunos_b_004;The Three Orange Peris;1.0;1.0;b;repeated story
+muslim;kunos_a_003;the rose-beauty;kunos_b_005;The Rose-Beauty;1.0;1.0;b;repeated story
+muslim;kunos_a_009;the magic turban, the magic whip, and the magic carpet;kunos_b_012;The Magic Turban, the Magic Whip and the Magic Carpet;1.0;1.0;b;repeated story
+muslim;kunos_a_011;the crow-peri;kunos_b_016;The Crow-Peri;1.0;1.0;b;repeated story
+muslim;kunos_a_012;the forty princes and the seven-headed dragon;kunos_b_017;The Forty Princes and the Seven-headed Dragon;1.0;1.0;b;repeated story
 muslim;lane_006;story of the fisherman;lang_005;the story of the fisherman;1.0;1.0;a;repeated story
 muslim;lane_008;story of the husband and the parrot;lang_007;the story of the husband and the parrot;1.0;1.0;a;repeated story
 muslim;lane_030;the barber's story of his fifth brother;lang_017;the story of the barber's fifth brother;1.0;1.0;a;repeated story
 muslim;lane_031;the barber's story of his sixth brother;lang_018;the story of the barber's sixth brother;1.0;1.0;a;repeated story
-muslim;kunos_a_016;stone-patience and knife-patience;kunos_b_022;Patience-Stone and Patience-Knife;1.0;0.69;a;repeated story
+muslim;kunos_a_016;stone-patience and knife-patience;kunos_b_022;Patience-Stone and Patience-Knife;1.0;0.69;b;repeated story
 muslim;lane_010;story of the young king of the black islands;lang_009;the story of the young king of the black isles;0.6;0.91;a;repeated story
 muslim;lane_026;the barber's story of his first brother;lang_017;the story of the barber's fifth brother;0.6;0.91;a;repeated story
 muslim;lane_030;the barber's story of his fifth brother;lang_018;the story of the barber's sixth brother;0.6;0.91;a;repeated story
@@ -101,13 +101,13 @@ muslim;lane_026;the barber's story of his first brother;lang_018;the story of th
 muslim;lane_028;the barber's story of his third brother;lang_017;the story of the barber's fifth brother;0.6;0.86;a;repeated story
 muslim;lane_028;the barber's story of his third brother;lang_018;the story of the barber's sixth brother;0.6;0.86;a;repeated story
 muslim;lane_029;the barber's story of his fourth brother;lang_018;the story of the barber's sixth brother;0.6;0.84;a;repeated story
-muslim;kunos_a_015;the serpent-peri and the magic mirror;kunos_b_032;The Snake-Peri and the Magic Mirror;0.6;0.83;a;repeated story
+muslim;kunos_a_015;the serpent-peri and the magic mirror;kunos_b_032;The Snake-Peri and the Magic Mirror;0.6;0.83;b;repeated story
 muslim;lane_027;the barber's story of his second brother;lang_018;the story of the barber's sixth brother;0.6;0.8;a;repeated story
 muslim;lane_027;the barber's story of his second brother;lang_017;the story of the barber's fifth brother;0.6;0.76;a;repeated story
-muslim;kunos_a_006;the horse-devil and the witch;kunos_b_010;The Horse-Dew and the Witch;0.5;0.88;a;repeated story
+muslim;kunos_a_006;the horse-devil and the witch;kunos_b_010;The Horse-Dew and the Witch;0.5;0.88;b;repeated story
 muslim;kunos_a_014;the padishah of the forty peris;kunos_b_030;The Padishah of the Thirty Peris;0.5;0.88;b;repeated story
 muslim;kunos_a_015;the serpent-peri and the magic mirror;kunos_b_024;The Magic Mirror;0.5;0.65;both;
-muslim;kunos_a_008;the piece of liver;kunos_b_035;The Liver;0.5;0.62;a;repeated story
+muslim;kunos_a_008;the piece of liver;kunos_b_035;The Liver;0.5;0.62;b;repeated story
 muslim;lane_025;the barber's story of himself;lang_017;the story of the barber's fifth brother;0.4;0.58;a;repeated story
 muslim;lane_025;the barber's story of himself;lang_018;the story of the barber's sixth brother;0.4;0.58;a;repeated story
 muslim;lane_004;story of the second sheykh and the two black hounds;lang_004;the story of the second old man, and of the two black dogs;0.38;0.68;a;repeated story
@@ -206,3 +206,8 @@ muslim;lane_007;story of king yoonán and the sage doobán;lang_006;the story of
 muslim;lane_009;story of the envious wezeer and the prince and the ghooleh;lang_008;the story of the vizir who was punished;;;a;repeated story
 muslim;lane_011;story of the porter and the ladies of baghdád and of the three royal mendicants  &c.;lang_010;the story of the three calenders sons of kings and of five ladies of bagdad;;;a;repeated story
 muslim;lane_032;story of noor-ed-deen and enees-el-jelees;lang_020;noureddin and the fair persian;;;a;repeated story
+muslim;kunos_a_001;the stag-prince;kunos_b_002;The Brother and Sister;0.01;0.37;b;repeated story
+muslim;kunos_a_004;mad mehmed;kunos_b_013;Mahomet, the Bald-head;0.00;0.29;b;repeated story
+muslim;kunos_a_007;the cinder-youth;kunos_b_011;The Simpleton;0.02;0.38;b;repeated story
+muslim;kunos_a_010;the wind-demon;kunos_b_014;The Storm Fiend;0.02;0.49;b;repeated story
+muslim;kunos_a_017;the ghost of the spring and the shrew;kunos_b_025;The Imp of the Well;0.01;0.34;b;repeated story
