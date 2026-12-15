@@ -1,0 +1,69 @@
+﻿name;decision;note;kind;found_by;n;tales;n_sources;cap_share;det_share;ner_share;example;crane;grimm;jacobs;kunos_a;kunos_b;lane;lang;tibbitts
+abbas;remove;;?;capitals;3;3;1;1.0;0.0;0.0;"that ye are in the presence of the fifth of the sons of El-'Abbas, Haroon Er-Rasheed; therefore relate to him nothing but the";0;0;0;0;0;3;0;0
+ahmed;remove;;person;both;88;3;2;1.0;0.02;0.94;me time. While strolling along the waterside one day Prince Ahmed kicked his foot against a stone, and on taking it up he was;0;0;0;0;27;0;0;61
+aleppo;remove;;?;capitals;4;4;2;1.0;0.0;0.0;and 'Othmanee quinces, and peaches of 'Oman, and jasmine of Aleppo, and water-lilies of Damascus, and cucumbers of the Nile, a;0;0;0;0;0;3;1;0
+alexandria;remove;;place;both;3;3;2;1.0;0.0;1.0;"e to my country; for I have bought merchandise of Cairo and Alexandria. Will thou accompany me?--I answered, Yes;--and promised hi";0;0;0;0;0;2;1;0
+bagdad;remove;;place;both;31;11;3;1.0;0.0;1.0;n, up hill and down dale, until the minarets of the city of Bagdad came in sight. Strolling about the streets one day he met a;0;0;0;0;4;0;25;2
+baghdad;remove;;place;both;44;14;1;1.0;0.0;0.93;"There was a man of the city of Baghdad, who was unmarried, and he was a porter; and one day, as he";0;0;0;0;0;44;0;0
+balsora;remove;;place;both;13;6;1;1.0;0.0;1.0;pany of merchants who traded by sea, embarking with them at Balsora in a ship which we had fitted out between us. We set sai;0;0;0;0;0;0;13;0
+cairo;remove;;place;both;26;5;2;1.0;0.0;0.92;Know, O Prince of the Faithful, that there was, in Cairo, a Sultan, just and beneficent, who had a wise and well-inf;0;0;0;0;0;23;3;0
+damascus;remove;;place;both;28;5;2;1.0;0.0;0.89;eaches of 'Oman, and jasmine of Aleppo, and water-lilies of Damascus, and cucumbers of the Nile, and Egyptian limes, and Sultane;0;0;0;0;0;26;2;0
+el;remove;part of an Arabic name (El-'Abbas);place;both;5;3;1;1.0;0.0;0.6;costed him a woman wrapped in an veil of the manufacture of El-Mosil, composed of gold-embroidered silk, with a border of ;0;0;0;0;0;5;0;0
+el-barmekee;remove;;person;both;5;4;1;1.0;0.0;0.8;f it be so, then, he replied, I will go to-morrow to Jaafar El-Barmekee, and relate the matter to him, and he shall kill every ass-;0;0;0;0;0;5;0;0
+el-basrah;remove;;place;capitals;39;5;1;1.0;0.0;0.41; proceeded for some days, until we drew near to the city of El-Basrah, the buildings of which loomed before us at the approach of;0;0;0;0;0;39;0;0
+el-mosil;remove;;place;capitals;7;4;1;1.0;0.0;0.14;costed him a woman wrapped in an veil of the manufacture of El-Mosil, composed of gold-embroidered silk, with a border of gold l;0;0;0;0;0;7;0;0
+er-rasheed;remove;;?;capitals;9;6;1;1.0;0.0;0.0;nd the cause of the knocking was this. The Caliph Haroon Er-Rasheed had gone forth this night to see and hear what news he coul;0;0;0;0;0;9;0;0
+es-samit;remove;;?;capitals;4;3;1;1.0;0.0;0.0;" my characteristic appellation, since they have surnamed me Es-Samit; and, as the poet has said,-- Seldom have thou seen a pe";0;0;0;0;0;4;0;0
+gretel;remove;;person;both;94;3;1;1.0;0.01;0.88;nd his two children. The boy was called Hansel and the girl Gretel. He had little to bite and to break, and once when great de;0;94;0;0;0;0;0;0
+hans;remove;;person;both;104;3;1;1.0;0.0;0.87;bout the matter? One of these lucky beings was neighbour Hans. Seven long years he had worked hard for his master. At las;0;104;0;0;0;0;0;0
+haroon;remove;;person;capitals;14;7;2;1.0;0.0;0.14;"here; and the cause of the knocking was this. The Caliph Haroon Er-Rasheed had gone forth this night to see and hear what n";0;0;0;0;0;9;0;5
+haroun-al-raschid;remove;;?;capitals;8;4;1;1.0;0.0;0.0;In the times of the Caliph Haroun-al-Raschid there lived in Bagdad a poor porter named Hindbad, who on a;0;0;0;0;0;0;8;0
+hindbad;remove;"the porter in the Sindbad frame story; spaCy took him for a place";place;both;14;7;1;1.0;0.07;1.0;Haroun-al-Raschid there lived in Bagdad a poor porter named Hindbad, who on a very hot day was sent to carry a heavy load from ;0;0;0;0;0;0;14;0
+jaafar;remove;;person;capitals;102;7;1;1.0;0.01;0.07; to see and hear what news he could collect, accompanied by Jaafar his Vizier, and Mesroor his executioner. It was his custom ;0;0;0;0;0;102;0;0
+jack;remove;;person;both;165;10;2;0.98;0.04;0.98;Once on a time there was a boy named Jack, and one morning he started to go and seek his fortune. ;0;2;163;0;0;0;0;0
+kafoor;remove;;person;capitals;11;3;1;1.0;0.0;0.09;-to which the other of the two replied, What aileth thee, O Kafoor? The former rejoined, Were we not here at the hour of night;0;0;0;0;0;11;0;0
+mahomet;remove;a character in all four kunos_b tales (fisherman, the Bald-head, a prince, Astrology), never the Prophet;person;capitals;58;4;1;1.0;0.05;0.36;THERE was once a fisherman of the name of Mahomet, who made a living by catching fish and selling them. One d;0;0;0;0;58;0;0;0
+mesroor;remove;;person;capitals;14;4;1;1.0;0.0;0.21;ews he could collect, accompanied by Jaafar his Vizier, and Mesroor his executioner. It was his custom to disguise himself in t;0;0;0;0;0;14;0;0
+noor-ed-deen;remove;;person;both;142;3;1;1.0;0.02;0.87;r it is not more extraordinary than the story of the Vizier Noor-ed-Deen, and Shems-ed-Deen, his brother.--What story, said the Cali;0;0;0;0;0;142;0;0
+shah-zeman;remove;;person;both;23;3;1;1.0;0.0;0.52;He was called King Shahriyar: his younger brother was named Shah-Zeman, and was King of Samarkand. The administration of their gov;0;0;0;0;0;23;0;0
+shahrazad;remove;;person;both;11;6;1;1.0;0.0;0.73;"w the Vizier had two daughters; the elder of whom was named Shahrazad; and the younger, Dunyazad. The former had read various boo";0;0;0;0;0;11;0;0
+sindbad;remove;;person;capitals;40;7;1;1.0;0.05;0.02; you live in Bagdad, and not know that here lives the noble Sindbad the Sailor, that famous traveller who sailed over every sea;0;0;0;0;0;0;40;0
+ssarwala;remove;;person;capitals;11;11;1;1.0;0.0;0.09;"and Ssidi said, ""Ruler of Destiny, thou have spoken words:--Ssarwala missbrod jakzang!"" Thus spoke he, and burst from the sack t";0;0;0;0;0;0;0;11
+ssidi;remove;;person;both;58;12;1;1.0;0.02;0.95;eaceful wandering Chan, and how instructive and learned the Ssidi will be found, all this is developed in thirteen pleasing n;0;0;0;0;0;0;0;58
+sunshine;remove;;person;spacy;9;3;3;0.78;0.11;0.78; happy land. This Chan had a wife and a son, whose name was Sunshine (Narrani Garral). Upon the death of his first wife the Chan;0;1;0;0;0;0;1;7
+thirteenth;remove;"a character's name in Crane; the lowercase ordinal stays";place;capitals;45;6;4;0.89;0.13;0.02;ather who had thirteen sons, the youngest of whom was named Thirteenth. The father had hard work to support his children, but made;41;1;0;0;2;0;0;1
+tom;remove;;person;both;62;4;2;1.0;0.02;0.97;"rt after me, for I want to make haste.' 'Oh, father,' cried Tom, 'I will take care of that; the cart shall be in the wood b";0;27;35;0;0;0;0;0
+tommy;remove;;person;both;16;3;2;1.0;0.0;1.0; spot! and when he was dead they cut open his body, and set Tommy free. 'Ah!' said the father, 'what fears we have had for yo;0;1;15;0;0;0;0;0
+vinegar;remove;;person;both;31;3;3;0.81;0.13;0.81;Mr. and Mrs. Vinegar lived in a vinegar bottle. Now, one day, when Mr. Vinegar w;1;4;26;0;0;0;0;0
+yoonan;remove;;person;both;11;3;1;1.0;0.0;0.73; lie, thou accursed! I and thou are like the Vizier of King Yoonan and the sage Dooban.--What, said the 'Efreet, was the case ;0;0;0;0;0;11;0;0
+adam;keep;the first man, a religious figure ('sons of Adam' = humankind);person;both;9;8;3;1.0;0.0;1.0; their stratagems. Do thou not consider that Iblees ejected Adam by means of woman? And another poet says:-- Abstain f;0;0;0;0;0;5;1;3
+ah;keep;;person;capitals;126;57;8;0.88;0.01;0.1;"art sink, and, not knowing what to do, she cried out:-- ""Ah! King of Love, You did it, and said it. You disappeared fro";32;52;9;1;1;21;7;3
+allah;keep;;person;capitals;328;60;5;1.0;0.01;0.02; to have lost his head for joy. So he took the little ones (Allah had not blessed him with children of his own) and carried t;0;0;0;13;84;228;2;1
+arabic;keep;a language, not a name;?;capitals;3;3;2;1.0;0.0;0.0;e was acquainted with ancient Greek, Persian, modern Greek, Arabic, and Syriac books, and with medicine and astrology, both wi;0;0;0;0;0;1;2;0
+arise;keep;;person;spacy;33;21;3;0.67;0.06;0.58; fled from his head, and he said to his brother Shah-Zeman, Arise, and let us travel whither we please, and renounce the rega;0;1;0;0;0;25;0;7
+bravo;keep;;?;capitals;4;3;2;1.0;0.0;0.0;"ll the attendants to drink, and there was some water left. ""Bravo!"" cried the king, and summoned the butler. ""This is your hu";3;1;0;0;0;0;0;0
+china;keep;;place;both;24;6;3;0.92;0.04;1.0;was, in ancient times, a King of the countries of India and China, possessing numerous troops, and guards, and servants, and ;0;0;0;0;0;4;19;1
+click;keep;;?;capitals;52;37;3;0.9;0.06;0.0; left, and he flew right away to a mill, and the mill went 'Click clack, click clack, click clack.' Inside the mill were twen;0;6;1;0;45;0;0;0
+egypt;keep;;place;both;21;4;2;1.0;0.0;0.95;t of his fortune, he must sell his business and emigrate to Egypt. The younger, however, got wind of his brother's intention,;0;0;0;0;2;19;0;0
+el-islam;keep;;?;capitals;3;3;1;1.0;0.0;0.0;"irst; but I exhorted him previously to embrace the faith of El-Islam. Now I die; and may God supply my place to you.--Having thu";0;0;0;0;0;3;0;0
+friday;keep;;?;capitals;11;6;3;1.0;0.18;0.0;"ur hands."" ""I will do so another time,"" replied Jack. On Friday, Lazy Jack again went out, and hired himself to a baker, wh";0;0;1;0;1;9;0;0
+god;keep;;person;capitals;387;58;7;1.0;0.02;0.02;"refore I will rather enjoy my life in old age, and in youth God's will be done."" So she answered: ""In old age."" ""Be it as y";5;16;6;0;3;315;1;41
+hark;keep;;?;capitals;6;6;2;1.0;0.0;0.0;me the countryman began to look grave, and shook his head. 'Hark ye!' said he, 'my worthy friend, you seem a good sort of fe;0;5;1;0;0;0;0;0
+hi;keep;;?;capitals;3;3;2;1.0;0.0;0.0;ers, and they were attracted and descended on it in hosts. 'Hi! who invited you?' said the little tailor, and drove the un;0;2;0;1;0;0;0;0
+india;keep;;place;both;11;8;3;1.0;0.0;0.73;hat there was, in ancient times, a King of the countries of India and China, possessing numerous troops, and guards, and serv;0;0;0;0;0;6;4;1
+john;keep;'by St. John', an oath;place;both;4;3;3;1.0;0.0;0.75;"y?"" ""Truly."" ""Well, if you will give me your promise by St. John not to harm him, I will show you a live man."" ""Oh! just see";2;1;1;0;0;0;0;0
+kaf;keep;;person;both;3;3;1;1.0;0.0;0.67;"ould cry in it, and would transport its stones beyond Mount Kaf.--Thou lie, thou infamous woman, replied the slave; and I s";0;0;0;0;0;3;0;0
+mohammed;keep;"the Prophet (profession of faith); a few uses in lane_032 are a king of that name";person;both;20;8;2;1.0;0.15;0.7;"d peace be on the lord of apostles, our lord and our master Mohammed, and his Family; blessing and peace, enduring and constant,";0;0;0;0;0;19;0;1
+monday;keep;;?;capitals;8;3;3;1.0;0.0;0.0;" and Sunday"" repeated several times. Then he answered: ""And Monday."" ""Oh, heavens!"" said they who were singing. ""Who is this w";4;0;2;0;0;2;0;0
+mr;keep;;?;capitals;90;9;2;1.0;0.03;0.0; dog lay, so as to drive over him, called out, 'Stop! stop! Mr Carter, or it shall be the worse for you.' But the carter, ;0;15;75;0;0;0;0;0
+mrs;keep;;person;capitals;24;4;2;1.0;0.0;0.46; did not move a limb, and behaved as if he were stone dead. Mrs Fox went up to her room, shut herself in, and her maid, Mis;0;11;13;0;0;0;0;0
+oh;keep;;?;capitals;247;93;8;0.93;0.01;0.0; and night, and no one buys any. When you come there, say: 'Oh, what fine bread! bread like this I have never eaten,' and ;37;47;41;9;81;15;12;5
+paradise;keep;;place;spacy;34;16;6;0.76;0.15;0.59;"wife. ""Jack Hannaford."" ""Where do you come from?"" ""Paradise."" ""Lord a' mercy! and maybe you have seen my old man the";0;0;2;1;12;11;1;7
+persia;keep;;place;both;38;9;3;1.0;0.03;0.95;r with clothes such as were worn by the ancient monarchs of Persia. Among these was a loose gown embroidered with red gold, pr;0;0;0;0;0;1;31;6
+providence;keep;;place;spacy;10;7;3;0.8;0.1;0.8;ed into another compartment of the tent, where, favoured by Providence, she was able to release herself and flee. Meanwhile the;0;0;0;0;1;5;0;4
+saturday;keep;;?;capitals;6;3;3;1.0;0.0;0.0;"s one o'clock, he heard a clanking of chains and the words ""Saturday and Sunday"" repeated several times. Then he answered: ""And ";4;0;1;0;0;1;0;0
+suleyman;keep;King Solomon as a religious figure (the seal of Suleyman that binds the jinn);person;capitals;46;6;1;1.0;0.0;0.11;per of lead, bearing the impression of the seal of our lord Suleyman. At the sight of this, the fisherman was rejoiced, and said;0;0;0;0;0;46;0;0
+sunday;keep;;?;capitals;13;6;3;1.0;0.08;0.0;"nd said: ""There is the king; let us invite him to dinner on Sunday. Shall we not?"" ""Yes, yes,"" they all said. So the king was ";8;3;2;0;0;0;0;0
+wo;keep;;?;capitals;27;12;1;0.96;0.19;0.0;lord is careless in not making any inquiry respecting her.--Wo to thee! said the other: has our lord any knowledge of her ;0;0;0;0;0;27;0;0
+worm;keep;the Laidly Worm, a dragon: a creature, not a personal name;?;capitals;19;3;3;0.84;0.11;0.0;spell. And this was her spell: I weird ye to be a Laidly Worm, And borrowed shall ye never be, Until Childe Wynd, the Kin;0;1;17;1;0;0;0;0
+yes;keep;;place;capitals;192;90;8;0.81;0.03;0.02;"e his feet. ""Rosella, do you really want to know my name?"" ""Yes."" And the water came up to his waist, for he had become a b";43;45;23;1;14;53;7;6

@@ -1,0 +1,403 @@
+﻿original;replacement;type;source;reason
+wezeer;vizier;spelling;;Lane's transliteration
+vezir;vizier;spelling;;Turkish spelling (kunos_b)
+vizir;vizier;spelling;;"Lang's spelling; also in grand-vizir"
+khaleefeh;caliph;spelling;;Lane's transliteration
+emeer;emir;spelling;;Lane's transliteration
+sheykh;sheikh;spelling;;Lane's transliteration
+kadee;cadi;spelling;;"Lane's transliteration; cadi is the spelling Lang and kunos_b use"
+memlook;mameluke;spelling;;Lane's transliteration
+walee;governor;translation;;Lane: the city's chief magistrate
+shahzada;prince;translation;;"Turkish 'prince', left untranslated in kunos_b; Bain writes prince / King's son"
+lala;servant;translation;;Turkish: a prince's servant and guardian
+jinnee;jinn;spelling;;Lane's transliteration
+jinneeyeh;jinn;spelling;;Lane: a female jinn
+jann;jinn;spelling;;Lane: a class of jinn
+jin;jinn;spelling;kunos_b;kunos_b spelling ('an in or a jin')
+genie;jinn;spelling;;Lang's word for jinn
+genii;jinn;spelling;;plural of genie
+genius;jinn;translation;lang;"Lang's word for a jinn (Danhasch in Camaralzaman); elsewhere genius keeps its English sense"
+efrit;efreet;spelling;;"Bain's spelling; efreet is the spelling most used in the corpus (Lane, Tibbitts)"
+dew;demon;translation;kunos_b;"Turkish dev, left untranslated; also changes dew-woman, dew-mother"
+devil;demon;translation;kunos_a;"Bain translates dev as devil; the Christian devil is a separate theme"
+tschadkurr;demon;translation;;Tibbitts' Mongolian word, glossed by him as 'evil spirits'
+serai;palace;translation;;Turkish 'palace'
+khan;inn;translation;lane;Lane: a caravanserai (not the ruler)
+han;inn;translation;kunos_b;Turkish 'inn'
+tscharschi;bazaar;translation;;"Turkish 'market'; Bain's word in kunos_a is bazaar"
+djami;mosque;translation;;Turkish 'mosque'
+handschar;dagger;translation;;Turkish 'dagger'
+chibouque;pipe;translation;;Turkish long pipe (kunos_b spelling)
+chibook;pipe;translation;;Turkish long pipe (kunos_a spelling)
+helwa;halva;spelling;;"the sweet; halva is the English spelling"
+mikra'ah;whip;translation;;Lane: a whip
+izar;veil;translation;;Lane: a woman's outer wrap, worn over the face
+mastabah;bench;translation;;Lane: a stone bench outside a house
+farajeeyeh;robe;translation;;Lane: a long outer robe
+kur-an;koran;spelling;;Lane's transliteration
+kuran;koran;spelling;;Lane's transliteration
+hareem;harem;spelling;;Lane's transliteration
+mussulman;muslim;spelling;;older English word
+moslem;muslim;spelling;;older English spelling
+mahometan;muslim;spelling;;older English word
+kismet;fate;translation;;"Turkish 'fate'; reported with and without this row"
+para;coin;translation;;Turkish coin (kunos_b)
+piastre;coin;translation;;Turkish coin (kunos_b)
+dirhem;coin;translation;;Arabic silver coin (Lane)
+dinar;coin;translation;;Arabic gold coin (Tibbitts)
+gold-piece;gold-coin;synonym;;"kunos_b; tokenised later as gold + coin"
+ducat;coin;synonym;;European coin (Crane, Grimm, kunos_b)
+sequin;coin;synonym;;Venetian coin (Lang, Kunos)
+taler;coin;synonym;;German coin (Grimm)
+damsel;girl;synonym;;"Bain and Lane; girl is used by every collection"
+maiden;girl;synonym;;kunos_b and Tibbitts
+female;woman;synonym;lane;Lane uses 'a female' for a woman
+beheld;saw;synonym;;mostly Lane and Tibbitts
+behold;see;synonym;;archaic
+beholding;seeing;synonym;;archaic
+espied;saw;synonym;;archaic
+inquired;asked;synonym;;"kunos_b, Lane, Lang, Tibbitts; never in Crane or Jacobs"
+inquire;ask;synonym;;as inquired
+inquiring;asking;synonym;;as inquired
+befallen;happened;synonym;;mostly Lane
+befell;happened;synonym;;archaic
+befall;happen;synonym;;archaic
+dwelt;lived;synonym;;archaic
+dwell;live;synonym;;archaic (dwelling, the noun, is not changed)
+slew;killed;synonym;;archaic
+slay;kill;synonym;;archaic
+slain;killed;synonym;;archaic
+countenance;face;synonym;;mostly Lane
+steed;horse;synonym;;Bain and kunos_b
+repast;meal;synonym;;Lane and Lang
+viands;food;synonym;;archaic
+victuals;food;synonym;;archaic
+raiment;clothes;synonym;;archaic
+apparel;clothes;synonym;;Lane
+attire;clothes;synonym;;Lane
+garment;clothes;synonym;;literary
+attired;dressed;synonym;;Lane
+clad;dressed;synonym;;Lane
+saloon;hall;synonym;;Lane: a large room
+conversed;talked;synonym;;Lane
+conversing;talking;synonym;;Lane
+betook;went;synonym;;Tibbitts
+betake;go;synonym;;archaic
+mohammad;mohammed;spelling;;"Lane's spelling of the Prophet's name; Tibbitts and the outline write Mohammed"
+hath;has;archaic;;irregular archaic form
+doth;does;archaic;;irregular archaic form
+saith;says;archaic;;irregular archaic form
+hast;have;archaic;;irregular archaic form
+dost;do;archaic;;irregular archaic form
+thou art;thou are;archaic;;irregular archaic form
+art thou;are thou;archaic;;irregular archaic form
+wilt;will;archaic;;irregular archaic form
+willst;will;archaic;;irregular archaic form
+shalt;shall;archaic;;irregular archaic form
+canst;can;archaic;;irregular archaic form
+wast;was;archaic;;irregular archaic form
+wert;were;archaic;;irregular archaic form
+didst;did;archaic;;irregular archaic form
+hadst;had;archaic;;irregular archaic form
+saidst;said;archaic;;irregular archaic form
+wouldst;would;archaic;;irregular archaic form
+wouldest;would;archaic;;irregular archaic form
+shouldst;should;archaic;;irregular archaic form
+couldst;could;archaic;;irregular archaic form
+mayst;may;archaic;;irregular archaic form
+mayest;may;archaic;;irregular archaic form
+mightest;might;archaic;;irregular archaic form
+sayst;say;archaic;;irregular archaic form
+spake;spoke;archaic;;irregular archaic form
+quoth;said;archaic;;irregular archaic form
+blest;blessed;archaic;;irregular archaic form
+ablest;able;archaic;;-eth / -est form, generated
+aboundeth;abounds;archaic;;-eth / -est form, generated
+accomplisheth;accomplishes;archaic;;-eth / -est form, generated
+accusest;accuse;archaic;;-eth / -est form, generated
+accuseth;accuses;archaic;;-eth / -est form, generated
+acheth;aches;archaic;;-eth / -est form, generated
+acteth;acts;archaic;;-eth / -est form, generated
+addressest;address;archaic;;-eth / -est form, generated
+addresseth;addresses;archaic;;-eth / -est form, generated
+affecteth;affects;archaic;;-eth / -est form, generated
+affirmest;affirm;archaic;;-eth / -est form, generated
+agreeth;agrees;archaic;;-eth / -est form, generated
+alighteth;alights;archaic;;-eth / -est form, generated
+answerest;answer;archaic;;-eth / -est form, generated
+appearest;appear;archaic;;-eth / -est form, generated
+appointeth;appoints;archaic;;-eth / -est form, generated
+approacheth;approaches;archaic;;-eth / -est form, generated
+arrivest;arrive;archaic;;-eth / -est form, generated
+askest;ask;archaic;;-eth / -est form, generated
+assertest;assert;archaic;;-eth / -est form, generated
+asserteth;asserts;archaic;;-eth / -est form, generated
+assisteth;assists;archaic;;-eth / -est form, generated
+atest;ate;archaic;;-eth / -est form, generated
+attaineth;attains;archaic;;-eth / -est form, generated
+attendeth;attends;archaic;;-eth / -est form, generated
+awaiteth;awaits;archaic;;-eth / -est form, generated
+awakest;awake;archaic;;-eth / -est form, generated
+awaketh;awakes;archaic;;-eth / -est form, generated
+awkwardest;awkward;archaic;;-eth / -est form, generated
+bearest;bear;archaic;;-eth / -est form, generated
+beareth;bears;archaic;;-eth / -est form, generated
+beatest;beat;archaic;;-eth / -est form, generated
+beautifullest;beautiful;archaic;;-eth / -est form, generated
+becomest;become;archaic;;-eth / -est form, generated
+becometh;becomes;archaic;;-eth / -est form, generated
+beholdest;behold;archaic;;-eth / -est form, generated
+beholdeth;beholds;archaic;;-eth / -est form, generated
+belongest;belong;archaic;;-eth / -est form, generated
+belongeth;belongs;archaic;;-eth / -est form, generated
+blazeth;blazes;archaic;;-eth / -est form, generated
+blindeth;blinds;archaic;;-eth / -est form, generated
+blowest;blow;archaic;;-eth / -est form, generated
+boughtest;bought;archaic;;-eth / -est form, generated
+breaketh;breaks;archaic;;-eth / -est form, generated
+bringest;bring;archaic;;-eth / -est form, generated
+bringeth;brings;archaic;;-eth / -est form, generated
+brokest;broke;archaic;;-eth / -est form, generated
+broughtest;brought;archaic;;-eth / -est form, generated
+burneth;burns;archaic;;-eth / -est form, generated
+calleth;calls;archaic;;-eth / -est form, generated
+camest;came;archaic;;-eth / -est form, generated
+captureth;captures;archaic;;-eth / -est form, generated
+careth;cares;archaic;;-eth / -est form, generated
+causeth;causes;archaic;;-eth / -est form, generated
+ceaseth;ceases;archaic;;-eth / -est form, generated
+celebrateth;celebrates;archaic;;-eth / -est form, generated
+changeth;changes;archaic;;-eth / -est form, generated
+chargest;charge;archaic;;-eth / -est form, generated
+cheerest;cheer;archaic;;-eth / -est form, generated
+choicest;choice;archaic;;-eth / -est form, generated
+cleverest;clever;archaic;;-eth / -est form, generated
+coarsest;coarse;archaic;;-eth / -est form, generated
+comest;come;archaic;;-eth / -est form, generated
+commandeth;commands;archaic;;-eth / -est form, generated
+complainest;complain;archaic;;-eth / -est form, generated
+compriseth;comprises;archaic;;-eth / -est form, generated
+concealeth;conceals;archaic;;-eth / -est form, generated
+concerneth;concerns;archaic;;-eth / -est form, generated
+consisteth;consists;archaic;;-eth / -est form, generated
+containeth;contains;archaic;;-eth / -est form, generated
+correspondeth;corresponds;archaic;;-eth / -est form, generated
+corrupteth;corrupts;archaic;;-eth / -est form, generated
+cunningest;cunning;archaic;;-eth / -est form, generated
+cutteth;cuts;archaic;;-eth / -est form, generated
+darest;dare;archaic;;-eth / -est form, generated
+dareth;dares;archaic;;-eth / -est form, generated
+decreest;decree;archaic;;-eth / -est form, generated
+decreeth;decrees;archaic;;-eth / -est form, generated
+delightest;delight;archaic;;-eth / -est form, generated
+delivereth;delivers;archaic;;-eth / -est form, generated
+demandest;demand;archaic;;-eth / -est form, generated
+demandeth;demands;archaic;;-eth / -est form, generated
+denoteth;denotes;archaic;;-eth / -est form, generated
+departest;depart;archaic;;-eth / -est form, generated
+departeth;departs;archaic;;-eth / -est form, generated
+deserteth;deserts;archaic;;-eth / -est form, generated
+deservest;deserve;archaic;;-eth / -est form, generated
+deserveth;deserves;archaic;;-eth / -est form, generated
+desirest;desire;archaic;;-eth / -est form, generated
+desireth;desires;archaic;;-eth / -est form, generated
+destroyeth;destroys;archaic;;-eth / -est form, generated
+diggeth;digs;archaic;;-eth / -est form, generated
+dispellest;dispel;archaic;;-eth / -est form, generated
+dispelleth;dispels;archaic;;-eth / -est form, generated
+doeth;does;archaic;;-eth / -est form, generated
+draweth;draws;archaic;;-eth / -est form, generated
+dresseth;dresses;archaic;;-eth / -est form, generated
+drinkest;drink;archaic;;-eth / -est form, generated
+drinketh;drinks;archaic;;-eth / -est form, generated
+dwellest;dwell;archaic;;-eth / -est form, generated
+dwelleth;dwells;archaic;;-eth / -est form, generated
+eatest;eat;archaic;;-eth / -est form, generated
+endureth;endures;archaic;;-eth / -est form, generated
+enterest;enter;archaic;;-eth / -est form, generated
+entertaineth;entertains;archaic;;-eth / -est form, generated
+equalleth;equals;archaic;;-eth / -est form, generated
+escapeth;escapes;archaic;;-eth / -est form, generated
+excelleth;excels;archaic;;-eth / -est form, generated
+excusest;excuse;archaic;;-eth / -est form, generated
+exhibiteth;exhibits;archaic;;-eth / -est form, generated
+existest;exist;archaic;;-eth / -est form, generated
+existeth;exists;archaic;;-eth / -est form, generated
+experienceth;experiences;archaic;;-eth / -est form, generated
+exposeth;exposes;archaic;;-eth / -est form, generated
+extendeth;extends;archaic;;-eth / -est form, generated
+faileth;fails;archaic;;-eth / -est form, generated
+falleth;falls;archaic;;-eth / -est form, generated
+favoureth;favours;archaic;;-eth / -est form, generated
+fearest;fear;archaic;;-eth / -est form, generated
+feareth;fears;archaic;;-eth / -est form, generated
+feelest;feel;archaic;;-eth / -est form, generated
+findest;find;archaic;;-eth / -est form, generated
+findeth;finds;archaic;;-eth / -est form, generated
+fleddest;fled;archaic;;-eth / -est form, generated
+floweth;flows;archaic;;-eth / -est form, generated
+forbiddeth;forbids;archaic;;-eth / -est form, generated
+forgeth;forges;archaic;;-eth / -est form, generated
+forgiveth;forgives;archaic;;-eth / -est form, generated
+foulest;foul;archaic;;-eth / -est form, generated
+frequenteth;frequents;archaic;;-eth / -est form, generated
+gangest;go;archaic;;-eth / -est form, generated
+gavest;gave;archaic;;-eth / -est form, generated
+gayest;gay;archaic;;-eth / -est form, generated
+givest;give;archaic;;-eth / -est form, generated
+greeteth;greets;archaic;;-eth / -est form, generated
+groweth;grows;archaic;;-eth / -est form, generated
+handsomest;handsome;archaic;;-eth / -est form, generated
+hangest;hang;archaic;;-eth / -est form, generated
+happeneth;happens;archaic;;-eth / -est form, generated
+hateth;hates;archaic;;-eth / -est form, generated
+heardest;heard;archaic;;-eth / -est form, generated
+heareth;hears;archaic;;-eth / -est form, generated
+heldest;held;archaic;;-eth / -est form, generated
+hindereth;hinders;archaic;;-eth / -est form, generated
+hopest;hope;archaic;;-eth / -est form, generated
+imaginest;imagine;archaic;;-eth / -est form, generated
+imposest;impose;archaic;;-eth / -est form, generated
+inciteth;incites;archaic;;-eth / -est form, generated
+inclineth;inclines;archaic;;-eth / -est form, generated
+increasest;increase;archaic;;-eth / -est form, generated
+indicateth;indicates;archaic;;-eth / -est form, generated
+induceth;induces;archaic;;-eth / -est form, generated
+informeth;informs;archaic;;-eth / -est form, generated
+inquireth;inquires;archaic;;-eth / -est form, generated
+keepest;keep;archaic;;-eth / -est form, generated
+keepeth;keeps;archaic;;-eth / -est form, generated
+keptest;kept;archaic;;-eth / -est form, generated
+killeth;kills;archaic;;-eth / -est form, generated
+kindleth;kindles;archaic;;-eth / -est form, generated
+kisseth;kisses;archaic;;-eth / -est form, generated
+knewest;knew;archaic;;-eth / -est form, generated
+knowest;know;archaic;;-eth / -est form, generated
+knoweth;knows;archaic;;-eth / -est form, generated
+leadeth;leads;archaic;;-eth / -est form, generated
+leavest;leave;archaic;;-eth / -est form, generated
+letteth;lets;archaic;;-eth / -est form, generated
+liberatest;liberate;archaic;;-eth / -est form, generated
+liest;lie;archaic;;-eth / -est form, generated
+lighteth;lights;archaic;;-eth / -est form, generated
+liketh;likes;archaic;;-eth / -est form, generated
+liveth;lives;archaic;;-eth / -est form, generated
+longeth;longs;archaic;;-eth / -est form, generated
+looketh;looks;archaic;;-eth / -est form, generated
+lovest;love;archaic;;-eth / -est form, generated
+loveth;loves;archaic;;-eth / -est form, generated
+lurketh;lurks;archaic;;-eth / -est form, generated
+madest;made;archaic;;-eth / -est form, generated
+maketh;makes;archaic;;-eth / -est form, generated
+manifesteth;manifests;archaic;;-eth / -est form, generated
+meaneth;means;archaic;;-eth / -est form, generated
+mentionest;mention;archaic;;-eth / -est form, generated
+openeth;opens;archaic;;-eth / -est form, generated
+opposeth;opposes;archaic;;-eth / -est form, generated
+overtaketh;overtakes;archaic;;-eth / -est form, generated
+paineth;pains;archaic;;-eth / -est form, generated
+pardoneth;pardons;archaic;;-eth / -est form, generated
+passeth;passes;archaic;;-eth / -est form, generated
+performeth;performs;archaic;;-eth / -est form, generated
+permittest;permit;archaic;;-eth / -est form, generated
+pleaseth;pleases;archaic;;-eth / -est form, generated
+possesseth;possesses;archaic;;-eth / -est form, generated
+poureth;pours;archaic;;-eth / -est form, generated
+prayeth;prays;archaic;;-eth / -est form, generated
+presenteth;presents;archaic;;-eth / -est form, generated
+pretendest;pretend;archaic;;-eth / -est form, generated
+preventeth;prevents;archaic;;-eth / -est form, generated
+proceedeth;proceeds;archaic;;-eth / -est form, generated
+quittest;quit;archaic;;-eth / -est form, generated
+reachest;reach;archaic;;-eth / -est form, generated
+reciteth;recites;archaic;;-eth / -est form, generated
+refreshest;refresh;archaic;;-eth / -est form, generated
+regardest;regard;archaic;;-eth / -est form, generated
+regardeth;regards;archaic;;-eth / -est form, generated
+rejoiceth;rejoices;archaic;;-eth / -est form, generated
+relateth;relates;archaic;;-eth / -est form, generated
+releasest;release;archaic;;-eth / -est form, generated
+remaineth;remains;archaic;;-eth / -est form, generated
+repenteth;repents;archaic;;-eth / -est form, generated
+requirest;require;archaic;;-eth / -est form, generated
+requireth;requires;archaic;;-eth / -est form, generated
+resemblest;resemble;archaic;;-eth / -est form, generated
+resembleth;resembles;archaic;;-eth / -est form, generated
+respiteth;respites;archaic;;-eth / -est form, generated
+restoreth;restores;archaic;;-eth / -est form, generated
+retirest;retire;archaic;;-eth / -est form, generated
+returneth;returns;archaic;;-eth / -est form, generated
+rideth;rides;archaic;;-eth / -est form, generated
+ripest;ripe;archaic;;-eth / -est form, generated
+rulest;rule;archaic;;-eth / -est form, generated
+ruleth;rules;archaic;;-eth / -est form, generated
+saluteth;salutes;archaic;;-eth / -est form, generated
+saveth;saves;archaic;;-eth / -est form, generated
+sawest;saw;archaic;;-eth / -est form, generated
+sayest;say;archaic;;-eth / -est form, generated
+seduceth;seduces;archaic;;-eth / -est form, generated
+seekest;seek;archaic;;-eth / -est form, generated
+seeketh;seeks;archaic;;-eth / -est form, generated
+seemest;seem;archaic;;-eth / -est form, generated
+seemeth;seems;archaic;;-eth / -est form, generated
+seest;see;archaic;;-eth / -est form, generated
+seeth;sees;archaic;;-eth / -est form, generated
+selleth;sells;archaic;;-eth / -est form, generated
+sentest;sent;archaic;;-eth / -est form, generated
+serveth;serves;archaic;;-eth / -est form, generated
+severest;severe;archaic;;-eth / -est form, generated
+shareth;shares;archaic;;-eth / -est form, generated
+shinest;shine;archaic;;-eth / -est form, generated
+shorteneth;shortens;archaic;;-eth / -est form, generated
+showeth;shows;archaic;;-eth / -est form, generated
+shunneth;shuns;archaic;;-eth / -est form, generated
+sittest;sit;archaic;;-eth / -est form, generated
+sitteth;sits;archaic;;-eth / -est form, generated
+slaughtereth;slaughters;archaic;;-eth / -est form, generated
+sleepest;sleep;archaic;;-eth / -est form, generated
+sleepeth;sleeps;archaic;;-eth / -est form, generated
+speakest;speak;archaic;;-eth / -est form, generated
+speaketh;speaks;archaic;;-eth / -est form, generated
+spendeth;spends;archaic;;-eth / -est form, generated
+springeth;springs;archaic;;-eth / -est form, generated
+standest;stand;archaic;;-eth / -est form, generated
+standeth;stands;archaic;;-eth / -est form, generated
+steppest;step;archaic;;-eth / -est form, generated
+stoodest;stood;archaic;;-eth / -est form, generated
+stoutest;stout;archaic;;-eth / -est form, generated
+strikest;strike;archaic;;-eth / -est form, generated
+sufferest;suffer;archaic;;-eth / -est form, generated
+suffereth;suffers;archaic;;-eth / -est form, generated
+summoneth;summons;archaic;;-eth / -est form, generated
+surpasseth;surpasses;archaic;;-eth / -est form, generated
+takest;take;archaic;;-eth / -est form, generated
+taketh;takes;archaic;;-eth / -est form, generated
+tastest;taste;archaic;;-eth / -est form, generated
+tellest;tell;archaic;;-eth / -est form, generated
+telleth;tells;archaic;;-eth / -est form, generated
+thinkest;think;archaic;;-eth / -est form, generated
+thoughtest;thought;archaic;;-eth / -est form, generated
+threatenest;threaten;archaic;;-eth / -est form, generated
+threateneth;threatens;archaic;;-eth / -est form, generated
+threwest;threw;archaic;;-eth / -est form, generated
+toldest;told;archaic;;-eth / -est form, generated
+tookest;took;archaic;;-eth / -est form, generated
+tormentest;torment;archaic;;-eth / -est form, generated
+transporteth;transports;archaic;;-eth / -est form, generated
+travelleth;travels;archaic;;-eth / -est form, generated
+trembleth;trembles;archaic;;-eth / -est form, generated
+turneth;turns;archaic;;-eth / -est form, generated
+undergoeth;undergoes;archaic;;-eth / -est form, generated
+understandeth;understands;archaic;;-eth / -est form, generated
+uttereth;utters;archaic;;-eth / -est form, generated
+vilest;vile;archaic;;-eth / -est form, generated
+wantest;want;archaic;;-eth / -est form, generated
+weepest;weep;archaic;;-eth / -est form, generated
+weepeth;weeps;archaic;;-eth / -est form, generated
+wentest;went;archaic;;-eth / -est form, generated
+willeth;wills;archaic;;-eth / -est form, generated
+wishest;wish;archaic;;-eth / -est form, generated
+wisheth;wishes;archaic;;-eth / -est form, generated
+withdrewest;withdrew;archaic;;-eth / -est form, generated
+withholdest;withhold;archaic;;-eth / -est form, generated
+wrotest;wrote;archaic;;-eth / -est form, generated
