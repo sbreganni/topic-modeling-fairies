@@ -1,0 +1,208 @@
+﻿religion;tale_a;title_a;tale_b;title_b;overlap;similarity;keep;reason
+christian;grimm_024;tom thumb;jacobs_025;the history of tom thumb;0.67;0.69;both;
+christian;grimm_013;cat and mouse in partnership;jacobs_034;the cat and the mouse;0.67;0.6;both;
+christian;crane_015;snow-white-fire-red;grimm_062;snow-white and rose-red;0.6;0.89;both;
+christian;grimm_001;the golden bird;jacobs_024;the golden arm;0.33;0.76;both;
+christian;grimm_043;the three languages;jacobs_002;the three sillies;0.33;0.64;both;
+christian;grimm_050;the golden goose;jacobs_024;the golden arm;0.33;0.64;both;
+christian;grimm_043;the three languages;jacobs_018;the story of the three bears;0.33;0.62;both;
+christian;crane_025;the fairy orlanda;jacobs_040;fairy ointment;0.33;0.59;both;
+christian;grimm_061;cat-skin;jacobs_034;the cat and the mouse;0.33;0.59;both;
+christian;grimm_040;the juniper-tree;jacobs_003;the rose-tree;0.33;0.57;both;
+christian;crane_023;the story of catherine and her fate;grimm_029;frederick and catherine;0.33;0.55;both;
+christian;crane_003;king bean;grimm_059;king grisly-beard;0.25;0.62;both;
+christian;grimm_020;the mouse, the bird, and the sausage;jacobs_010;mouse and mouser;0.25;0.6;both;
+christian;crane_026;the shepherd who made the king's daughter laugh;jacobs_029;earl mar's daughter;0.25;0.59;both;
+christian;grimm_028;the little peasant;jacobs_014;the story of the three little pigs;0.25;0.58;both;
+christian;grimm_056;the wedding of mrs fox;jacobs_026;mr. fox;0.25;0.57;both;
+christian;crane_011;the curse of the seven children;grimm_055;the seven ravens;0.25;0.56;both;
+christian;grimm_043;the three languages;jacobs_014;the story of the three little pigs;0.25;0.56;both;
+christian;crane_003;king bean;grimm_053;the king of the golden mountain;0.25;0.55;both;
+christian;crane_001;the king of love;grimm_059;king grisly-beard;0.25;0.54;both;
+christian;grimm_053;the king of the golden mountain;jacobs_024;the golden arm;0.25;0.53;both;
+christian;grimm_005;old sultan;jacobs_004;the old woman and her pig;0.25;0.52;both;
+christian;crane_024;the crumb in the beard;grimm_059;king grisly-beard;0.25;0.5;both;
+christian;grimm_024;tom thumb;jacobs_001;tom tit tot;0.25;0.5;both;
+christian;grimm_027;the old man and his grandson;jacobs_004;the old woman and her pig;0.2;0.62;both;
+christian;grimm_018;the valiant little tailor;jacobs_014;the story of the three little pigs;0.2;0.53;both;
+christian;grimm_001;the golden bird;jacobs_017;jack and his golden snuff-box;0.2;0.5;both;
+christian;grimm_013;cat and mouse in partnership;jacobs_016;titty mouse and tatty mouse;0.2;0.5;both;
+christian;grimm_062;snow-white and rose-red;jacobs_003;the rose-tree;0.2;0.5;both;
+christian;grimm_037;the wolf and the seven little kids;jacobs_014;the story of the three little pigs;0.17;0.62;both;
+christian;crane_022;the two humpbacks;grimm_024;tom thumb;0.0;0.64;both;
+christian;crane_003;king bean;grimm_060;iron hans;0.0;0.56;both;
+christian;grimm_021;mother holle;jacobs_002;the three sillies;0.0;0.56;both;
+christian;crane_024;the crumb in the beard;jacobs_018;the story of the three bears;0.0;0.55;both;
+christian;grimm_019;hansel and gretel;jacobs_003;the rose-tree;0.0;0.55;both;
+christian;grimm_034;the miser in the bush;jacobs_015;the master and his pupil;0.0;0.55;both;
+christian;grimm_051;the water of life;jacobs_015;the master and his pupil;0.0;0.55;both;
+christian;crane_013;the fair fiorita;jacobs_040;fairy ointment;0.0;0.54;both;
+christian;crane_028;don joseph pear;grimm_008;the dog and the sparrow;0.0;0.54;both;
+christian;crane_017;in love with a statue;grimm_020;the mouse, the bird, and the sausage;0.0;0.53;both;
+christian;crane_025;the fairy orlanda;grimm_030;sweetheart roland;0.0;0.53;both;
+christian;crane_029;fair brow;grimm_007;briar rose;0.0;0.53;both;
+christian;grimm_007;briar rose;jacobs_034;the cat and the mouse;0.0;0.53;both;
+christian;grimm_014;the goose-girl;jacobs_003;the rose-tree;0.0;0.53;both;
+christian;grimm_018;the valiant little tailor;jacobs_019;jack the giant-killer;0.0;0.53;both;
+christian;grimm_021;mother holle;jacobs_042;master of all masters;0.0;0.53;both;
+christian;crane_002;zelinda and the monster;grimm_003;jorinda and jorindel;0.0;0.52;both;
+christian;crane_002;zelinda and the monster;jacobs_010;mouse and mouser;0.0;0.52;both;
+christian;crane_003;king bean;jacobs_013;jack and the beanstalk;0.0;0.52;both;
+christian;crane_017;in love with a statue;jacobs_001;tom tit tot;0.0;0.52;both;
+christian;crane_025;the fairy orlanda;jacobs_021;childe rowland;0.0;0.52;both;
+christian;crane_029;fair brow;jacobs_040;fairy ointment;0.0;0.52;both;
+christian;grimm_010;the fisherman and his wife;jacobs_035;the fish and the ring;0.0;0.52;both;
+christian;grimm_011;the willow-wren and the bear;jacobs_018;the story of the three bears;0.0;0.52;both;
+christian;grimm_030;sweetheart roland;jacobs_021;childe rowland;0.0;0.52;both;
+christian;grimm_045;the four clever brothers;jacobs_018;the story of the three bears;0.0;0.52;both;
+christian;grimm_051;the water of life;jacobs_002;the three sillies;0.0;0.52;both;
+christian;crane_002;zelinda and the monster;jacobs_034;the cat and the mouse;0.0;0.5;both;
+christian;crane_007;the cistern;jacobs_035;the fish and the ring;0.0;0.5;both;
+christian;crane_009;cinderella;grimm_017;fundevogel;0.0;0.5;both;
+christian;crane_018;thirteenth;grimm_028;the little peasant;0.0;0.5;both;
+christian;crane_018;thirteenth;jacobs_012;teeny-tiny;0.0;0.5;both;
+christian;crane_018;thirteenth;jacobs_040;fairy ointment;0.0;0.5;both;
+christian;crane_020;the king who wanted a beautiful wife;grimm_051;the water of life;0.0;0.5;both;
+christian;crane_021;the bucket;grimm_048;the blue light;0.0;0.5;both;
+christian;crane_023;the story of catherine and her fate;jacobs_042;master of all masters;0.0;0.5;both;
+christian;crane_027;the ass that lays money;grimm_030;sweetheart roland;0.0;0.5;both;
+christian;crane_029;fair brow;grimm_008;the dog and the sparrow;0.0;0.5;both;
+christian;grimm_001;the golden bird;jacobs_004;the old woman and her pig;0.0;0.5;both;
+christian;grimm_002;hans in luck;jacobs_039;the ass, the table, and the stick;0.0;0.5;both;
+christian;grimm_005;old sultan;jacobs_021;childe rowland;0.0;0.5;both;
+christian;grimm_005;old sultan;jacobs_024;the golden arm;0.0;0.5;both;
+christian;grimm_011;the willow-wren and the bear;jacobs_041;the well of the world's end;0.0;0.5;both;
+christian;grimm_012;the frog-prince;jacobs_003;the rose-tree;0.0;0.5;both;
+christian;grimm_012;the frog-prince;jacobs_035;the fish and the ring;0.0;0.5;both;
+christian;grimm_014;the goose-girl;jacobs_024;the golden arm;0.0;0.5;both;
+christian;grimm_021;mother holle;jacobs_015;the master and his pupil;0.0;0.5;both;
+christian;grimm_021;mother holle;jacobs_043;the three heads of the well;0.0;0.5;both;
+christian;grimm_029;frederick and catherine;jacobs_023;the red ettin;0.0;0.5;both;
+christian;grimm_036;the white snake;jacobs_036;the magpie's nest;0.0;0.5;both;
+christian;grimm_038;the queen bee;jacobs_018;the story of the three bears;0.0;0.5;both;
+christian;grimm_051;the water of life;jacobs_042;master of all masters;0.0;0.5;both;
+christian;grimm_055;the seven ravens;jacobs_037;kate crackernuts;0.0;0.5;both;
+muslim;kunos_a_002;the three orange-peris;kunos_b_004;The Three Orange Peris;1.0;1.0;a;repeated story
+muslim;kunos_a_003;the rose-beauty;kunos_b_005;The Rose-Beauty;1.0;1.0;a;repeated story
+muslim;kunos_a_009;the magic turban, the magic whip, and the magic carpet;kunos_b_012;The Magic Turban, the Magic Whip and the Magic Carpet;1.0;1.0;a;repeated story
+muslim;kunos_a_011;the crow-peri;kunos_b_016;The Crow-Peri;1.0;1.0;a;repeated story
+muslim;kunos_a_012;the forty princes and the seven-headed dragon;kunos_b_017;The Forty Princes and the Seven-headed Dragon;1.0;1.0;a;repeated story
+muslim;lane_006;story of the fisherman;lang_005;the story of the fisherman;1.0;1.0;a;repeated story
+muslim;lane_008;story of the husband and the parrot;lang_007;the story of the husband and the parrot;1.0;1.0;a;repeated story
+muslim;lane_030;the barber's story of his fifth brother;lang_017;the story of the barber's fifth brother;1.0;1.0;a;repeated story
+muslim;lane_031;the barber's story of his sixth brother;lang_018;the story of the barber's sixth brother;1.0;1.0;a;repeated story
+muslim;kunos_a_016;stone-patience and knife-patience;kunos_b_022;Patience-Stone and Patience-Knife;1.0;0.69;a;repeated story
+muslim;lane_010;story of the young king of the black islands;lang_009;the story of the young king of the black isles;0.6;0.91;a;repeated story
+muslim;lane_026;the barber's story of his first brother;lang_017;the story of the barber's fifth brother;0.6;0.91;a;repeated story
+muslim;lane_030;the barber's story of his fifth brother;lang_018;the story of the barber's sixth brother;0.6;0.91;a;repeated story
+muslim;lane_031;the barber's story of his sixth brother;lang_017;the story of the barber's fifth brother;0.6;0.91;a;repeated story
+muslim;lane_029;the barber's story of his fourth brother;lang_017;the story of the barber's fifth brother;0.6;0.89;a;repeated story
+muslim;lane_026;the barber's story of his first brother;lang_018;the story of the barber's sixth brother;0.6;0.86;a;repeated story
+muslim;lane_028;the barber's story of his third brother;lang_017;the story of the barber's fifth brother;0.6;0.86;a;repeated story
+muslim;lane_028;the barber's story of his third brother;lang_018;the story of the barber's sixth brother;0.6;0.86;a;repeated story
+muslim;lane_029;the barber's story of his fourth brother;lang_018;the story of the barber's sixth brother;0.6;0.84;a;repeated story
+muslim;kunos_a_015;the serpent-peri and the magic mirror;kunos_b_032;The Snake-Peri and the Magic Mirror;0.6;0.83;a;repeated story
+muslim;lane_027;the barber's story of his second brother;lang_018;the story of the barber's sixth brother;0.6;0.8;a;repeated story
+muslim;lane_027;the barber's story of his second brother;lang_017;the story of the barber's fifth brother;0.6;0.76;a;repeated story
+muslim;kunos_a_006;the horse-devil and the witch;kunos_b_010;The Horse-Dew and the Witch;0.5;0.88;a;repeated story
+muslim;kunos_a_014;the padishah of the forty peris;kunos_b_030;The Padishah of the Thirty Peris;0.5;0.88;b;repeated story
+muslim;kunos_a_015;the serpent-peri and the magic mirror;kunos_b_024;The Magic Mirror;0.5;0.65;both;
+muslim;kunos_a_008;the piece of liver;kunos_b_035;The Liver;0.5;0.62;a;repeated story
+muslim;lane_025;the barber's story of himself;lang_017;the story of the barber's fifth brother;0.4;0.58;a;repeated story
+muslim;lane_025;the barber's story of himself;lang_018;the story of the barber's sixth brother;0.4;0.58;a;repeated story
+muslim;lane_004;story of the second sheykh and the two black hounds;lang_004;the story of the second old man, and of the two black dogs;0.38;0.68;a;repeated story
+muslim;lane_002;story of the merchant and the jinnee;lang_002;the story of the merchant and the genius;0.33;0.67;a;repeated story
+muslim;kunos_a_011;the crow-peri;kunos_b_009;The Fish-Peri;0.33;0.56;both;
+muslim;kunos_b_019;The Bird of Sorrow;tibbitts_012;The Bird-man;0.33;0.53;both;
+muslim;kunos_a_001;the stag-prince;kunos_b_034;Prince Ahmed;0.33;0.52;both;
+muslim;lane_018;story of the three apples, &c.;kunos_a_002;the three orange-peris;0.25;0.67;both;
+muslim;lane_018;story of the three apples, &c.;kunos_b_004;The Three Orange Peris;0.25;0.67;both;
+muslim;kunos_b_037;Sister and Brother;tibbitts_010;The History of Sunshine and his Brother;0.25;0.63;both;
+muslim;lane_016;story of the first of the three ladies of baghdád;lang_010;the story of the three calenders, sons of kings, and of five ladies of bagdad;0.22;0.51;a;repeated story
+muslim;lane_017;story of the second of the three ladies of baghdád;lang_010;the story of the three calenders, sons of kings, and of five ladies of bagdad;0.22;0.5;a;repeated story
+muslim;lane_014;story of the envier and the envied;lang_013;the story of the envious man and of him who was envied;0.2;0.63;a;repeated story
+muslim;lang_016;the little hunchback;kunos_b_033;Little Hyacinth's Kiosk;0.2;0.56;both;
+muslim;lane_026;the barber's story of his first brother;kunos_b_037;Sister and Brother;0.2;0.56;both;
+muslim;lane_028;the barber's story of his third brother;kunos_b_037;Sister and Brother;0.2;0.56;both;
+muslim;lane_030;the barber's story of his fifth brother;kunos_b_037;Sister and Brother;0.2;0.56;both;
+muslim;lane_031;the barber's story of his sixth brother;kunos_b_037;Sister and Brother;0.2;0.56;both;
+muslim;lang_017;the story of the barber's fifth brother;kunos_b_037;Sister and Brother;0.2;0.56;both;
+muslim;lang_018;the story of the barber's sixth brother;kunos_b_037;Sister and Brother;0.2;0.56;both;
+muslim;lane_023;story told by the jewish physician;lang_006;the story of the greek king and the physician douban;0.2;0.56;both;
+muslim;lane_027;the barber's story of his second brother;kunos_b_037;Sister and Brother;0.2;0.54;both;
+muslim;lane_029;the barber's story of his fourth brother;kunos_b_037;Sister and Brother;0.2;0.54;both;
+muslim;lang_003;the story of the first old man and of the hind;tibbitts_012;The Bird-man;0.2;0.54;both;
+muslim;kunos_a_014;the padishah of the forty peris;kunos_b_004;The Three Orange Peris;0.2;0.53;both;
+muslim;kunos_a_001;the stag-prince;kunos_b_023;The Dragon-Prince and the Step-Mother;0.2;0.5;both;
+muslim;lane_012;story of the first royal mendicant;lang_003;the story of the first old man and of the hind;0.17;0.62;both;
+muslim;lane_013;story of the second royal mendicant;lang_012;the story of the second calendar, son of a king;0.17;0.61;a;repeated story
+muslim;lane_012;story of the first royal mendicant;lang_011;the story of the first calender, son of a king;0.17;0.59;a;repeated story
+muslim;lane_015;story of the third royal mendicant;lang_014;the story of the third calendar, son of a king;0.17;0.59;a;repeated story
+muslim;lane_028;the barber's story of his third brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.57;both;
+muslim;lane_031;the barber's story of his sixth brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.57;both;
+muslim;lang_018;the story of the barber's sixth brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.57;both;
+muslim;lane_027;the barber's story of his second brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.55;both;
+muslim;lane_029;the barber's story of his fourth brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.55;both;
+muslim;lane_026;the barber's story of his first brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.52;both;
+muslim;lane_030;the barber's story of his fifth brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.52;both;
+muslim;lang_017;the story of the barber's fifth brother;tibbitts_010;The History of Sunshine and his Brother;0.17;0.52;both;
+muslim;lang_015;the seven voyages of sindbad the sailor;tibbitts_020;The Seven Stages of Roostem;0.17;0.5;both;
+muslim;lang_019;the adventures of prince camaralzaman and the princess badoura;tibbitts_006;The Adventures of the Rich Youth;0.14;0.5;both;
+muslim;lang_022;the adventures of haroun-al-raschid, caliph of bagdad;tibbitts_008;The Adventures of Massang;0.14;0.5;both;
+muslim;lane_013;story of the second royal mendicant;lang_004;the story of the second old man, and of the two black dogs;0.12;0.55;both;
+muslim;kunos_a_012;the forty princes and the seven-headed dragon;kunos_b_023;The Dragon-Prince and the Step-Mother;0.12;0.52;both;
+muslim;lang_019;the adventures of prince camaralzaman and the princess badoura;tibbitts_007;The Adventures of the Beggar's Son;0.12;0.51;both;
+muslim;kunos_a_001;the stag-prince;kunos_b_006;The Silent Princess;0.0;0.69;both;
+muslim;lane_006;story of the fisherman;kunos_b_009;The Fish-Peri;0.0;0.67;both;
+muslim;lang_005;the story of the fisherman;kunos_b_009;The Fish-Peri;0.0;0.67;both;
+muslim;lang_024;the story of sidi-nouman;tibbitts_012;The Bird-man;0.0;0.63;both;
+muslim;lane_025;the barber's story of himself;kunos_b_002;The Brother and Sister;0.0;0.6;both;
+muslim;lane_021;story told by the christian broker;kunos_b_037;Sister and Brother;0.0;0.6;both;
+muslim;lane_021;story told by the christian broker;tibbitts_010;The History of Sunshine and his Brother;0.0;0.6;both;
+muslim;kunos_b_043;Astrology;tibbitts_001;The Cobbler Astrologer;0.0;0.59;both;
+muslim;lane_006;story of the fisherman;tibbitts_012;The Bird-man;0.0;0.59;both;
+muslim;lane_014;story of the envier and the envied;lang_008;the story of the vizir who was punished;0.0;0.59;both;
+muslim;lang_005;the story of the fisherman;tibbitts_012;The Bird-man;0.0;0.59;both;
+muslim;kunos_a_008;the piece of liver;kunos_b_031;The Deceiver and the Thief;0.0;0.56;both;
+muslim;kunos_a_010;the wind-demon;tibbitts_012;The Bird-man;0.0;0.56;both;
+muslim;kunos_a_014;the padishah of the forty peris;kunos_b_009;The Fish-Peri;0.0;0.55;both;
+muslim;lane_026;the barber's story of his first brother;tibbitts_001;The Cobbler Astrologer;0.0;0.55;both;
+muslim;lane_028;the barber's story of his third brother;tibbitts_001;The Cobbler Astrologer;0.0;0.55;both;
+muslim;lane_030;the barber's story of his fifth brother;tibbitts_001;The Cobbler Astrologer;0.0;0.55;both;
+muslim;lane_031;the barber's story of his sixth brother;tibbitts_001;The Cobbler Astrologer;0.0;0.55;both;
+muslim;lang_017;the story of the barber's fifth brother;tibbitts_001;The Cobbler Astrologer;0.0;0.55;both;
+muslim;lang_018;the story of the barber's sixth brother;tibbitts_001;The Cobbler Astrologer;0.0;0.55;both;
+muslim;lang_026;the enchanted horse;kunos_a_005;the golden-haired children;0.0;0.54;both;
+muslim;kunos_a_007;the cinder-youth;kunos_b_031;The Deceiver and the Thief;0.0;0.54;both;
+muslim;kunos_a_007;the cinder-youth;kunos_b_037;Sister and Brother;0.0;0.54;both;
+muslim;lang_008;the story of the vizir who was punished;kunos_b_029;The Wizard and his Pupil;0.0;0.54;both;
+muslim;lane_029;the barber's story of his fourth brother;tibbitts_001;The Cobbler Astrologer;0.0;0.54;both;
+muslim;lane_002;story of the merchant and the jinnee;lang_026;the enchanted horse;0.0;0.53;both;
+muslim;kunos_a_001;the stag-prince;kunos_b_041;The Forlorn Princess;0.0;0.52;both;
+muslim;kunos_a_002;the three orange-peris;kunos_b_016;The Crow-Peri;0.0;0.52;both;
+muslim;kunos_a_004;mad mehmed;tibbitts_021;The Man who never Laughed;0.0;0.52;both;
+muslim;kunos_a_008;the piece of liver;kunos_b_034;Prince Ahmed;0.0;0.52;both;
+muslim;kunos_a_011;the crow-peri;kunos_b_004;The Three Orange Peris;0.0;0.52;both;
+muslim;kunos_b_001;The Creation;tibbitts_005;The Relations of Ssidi Kur;0.0;0.52;both;
+muslim;kunos_b_009;The Fish-Peri;tibbitts_023;The Shepherd and the Jogie;0.0;0.52;both;
+muslim;lang_025;the story of ali colia, merchant of bagdad;kunos_b_013;Mahomet, the Bald-head;0.0;0.52;both;
+muslim;lane_014;story of the envier and the envied;kunos_b_031;The Deceiver and the Thief;0.0;0.52;both;
+muslim;lane_002;story of the merchant and the jinnee;tibbitts_015;The Man and his Wife;0.0;0.52;both;
+muslim;kunos_a_014;the padishah of the forty peris;kunos_b_021;The Magic Hair-Pins;0.0;0.51;both;
+muslim;kunos_a_017;the ghost of the spring and the shrew;kunos_b_023;The Dragon-Prince and the Step-Mother;0.0;0.51;both;
+muslim;kunos_a_001;the stag-prince;kunos_b_009;The Fish-Peri;0.0;0.5;both;
+muslim;kunos_a_010;the wind-demon;kunos_b_008;The Wizard-Dervish;0.0;0.5;both;
+muslim;kunos_a_017;the ghost of the spring and the shrew;tibbitts_014;The Stealing of the Heart;0.0;0.5;both;
+muslim;lane_001;introduction;kunos_b_001;The Creation;0.0;0.5;both;
+muslim;kunos_b_002;The Brother and Sister;tibbitts_001;The Cobbler Astrologer;0.0;0.5;both;
+muslim;lang_008;the story of the vizir who was punished;kunos_b_008;The Wizard-Dervish;0.0;0.5;both;
+muslim;kunos_b_025;The Imp of the Well;tibbitts_015;The Man and his Wife;0.0;0.5;both;
+muslim;kunos_b_037;Sister and Brother;tibbitts_014;The Stealing of the Heart;0.0;0.5;both;
+muslim;lane_017;story of the second of the three ladies of baghdád;tibbitts_002;The Legend of the Terrestrial Paradise of Sheddád, the Son of 'A'd;0.0;0.5;both;
+muslim;lane_020;story of the humpback;lang_016;the little hunchback;0.0;0.5;a;repeated story
+muslim;lane_001;introduction;lang_001;the arabian nights;;;a;repeated story
+muslim;lane_003;story of the first sheykh and the gazelle;lang_003;the story of the first old man and of the hind;;;a;repeated story
+muslim;lane_007;story of king yoonán and the sage doobán;lang_006;the story of the greek king and the physician douban;;;a;repeated story
+muslim;lane_009;story of the envious wezeer and the prince and the ghooleh;lang_008;the story of the vizir who was punished;;;a;repeated story
+muslim;lane_011;story of the porter and the ladies of baghdád and of the three royal mendicants  &c.;lang_010;the story of the three calenders sons of kings and of five ladies of bagdad;;;a;repeated story
+muslim;lane_032;story of noor-ed-deen and enees-el-jelees;lang_020;noureddin and the fair persian;;;a;repeated story
