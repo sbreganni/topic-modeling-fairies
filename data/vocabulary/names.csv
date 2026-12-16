@@ -1,16 +1,14 @@
 ﻿name;decision;kind;note;removed;crane;grimm;jacobs;kunos_a;kunos_b;lane;lang;tibbitts
 jack;remove;person;;162;0;0;162;0;0;0;0;0
 noor-ed-deen;remove;person;;142;0;0;0;0;0;142;0;0
-hans;remove;person;;104;0;104;0;0;0;0;0;0
 jaafar;remove;person;;102;0;0;0;0;0;102;0;0
 gretel;remove;person;;94;0;94;0;0;0;0;0;0
-ahmed;remove;person;;88;0;0;0;0;27;0;0;61
+ahmed;remove;person;;80;0;0;0;0;19;0;0;61
 tom;remove;person;;62;0;27;35;0;0;0;0;0
-mahomet;remove;person;a character in all four kunos_b tales (fisherman, the Bald-head, a prince, Astrology), never the Prophet;58;0;0;0;0;58;0;0;0
-ssidi;remove;person;;58;0;0;0;0;0;0;0;58
+mahomet;remove;person;the fisherman in kunos_b, not the Prophet (all uses in kunos_b);56;0;0;0;0;56;0;0;0
 baghdad;remove;place;;44;0;0;0;0;0;44;0;0
-sindbad;remove;person;;40;0;0;0;0;0;0;40;0
 thirteenth;remove;place;"a character's name in Crane; the lowercase ordinal stays";40;40;0;0;0;0;0;0;0
+sindbad;remove;person;;40;0;0;0;0;0;0;40;0
 el-basrah;remove;place;;39;0;0;0;0;0;39;0;0
 bagdad;remove;place;;31;0;0;0;0;4;0;25;2
 damascus;remove;place;;28;0;0;0;0;0;26;2;0
@@ -18,52 +16,48 @@ cairo;remove;place;;26;0;0;0;0;0;23;3;0
 vinegar;remove;person;;25;0;0;25;0;0;0;0;0
 shah-zeman;remove;person;;23;0;0;0;0;0;23;0;0
 tommy;remove;person;;16;0;1;15;0;0;0;0;0
+hindbad;remove;place;"the porter in the Sindbad frame story (Lang); spaCy tags him as a place";14;0;0;0;0;0;0;14;0
 haroon;remove;person;;14;0;0;0;0;0;9;0;5
-hindbad;remove;place;"the porter in the Sindbad frame story; spaCy took him for a place";14;0;0;0;0;0;0;14;0
 mesroor;remove;person;;14;0;0;0;0;0;14;0;0
 balsora;remove;place;;13;0;0;0;0;0;0;13;0
 kafoor;remove;person;;11;0;0;0;0;0;11;0;0
 shahrazad;remove;person;;11;0;0;0;0;0;11;0;0
-ssarwala;remove;person;;11;0;0;0;0;0;0;0;11
 yoonan;remove;person;;11;0;0;0;0;0;11;0;0
 er-rasheed;remove;?;;9;0;0;0;0;0;9;0;0
 haroun-al-raschid;remove;?;;8;0;0;0;0;0;0;8;0
 el-mosil;remove;place;;7;0;0;0;0;0;7;0;0
-sunshine;remove;person;;7;0;0;0;0;0;0;0;7
-el;remove;place;part of an Arabic name (El-'Abbas);5;0;0;0;0;0;5;0;0
+el;remove;place;"part of Arabic names (El-'Abbas); the pieces of hyphenated names are also removed in tokens.ipynb (NAME_PARTS)";5;0;0;0;0;0;5;0;0
 el-barmekee;remove;person;;5;0;0;0;0;0;5;0;0
 aleppo;remove;?;;4;0;0;0;0;0;3;1;0
 es-samit;remove;?;;4;0;0;0;0;0;4;0;0
 abbas;remove;?;;3;0;0;0;0;0;3;0;0
 alexandria;remove;place;;3;0;0;0;0;0;2;1;0
-adam;keep;person;the first man, a religious figure ('sons of Adam' = humankind);0;0;0;0;0;0;0;0;0
-ah;keep;person;;0;0;0;0;0;0;0;0;0
-allah;keep;person;;0;0;0;0;0;0;0;0;0
-arabic;keep;?;a language, not a name;0;0;0;0;0;0;0;0;0
-arise;keep;person;;0;0;0;0;0;0;0;0;0
-bravo;keep;?;;0;0;0;0;0;0;0;0;0
-china;keep;place;;0;0;0;0;0;0;0;0;0
-click;keep;?;;0;0;0;0;0;0;0;0;0
-egypt;keep;place;;0;0;0;0;0;0;0;0;0
-el-islam;keep;?;;0;0;0;0;0;0;0;0;0
-friday;keep;?;;0;0;0;0;0;0;0;0;0
 god;keep;person;;0;0;0;0;0;0;0;0;0
-hark;keep;?;;0;0;0;0;0;0;0;0;0
-hi;keep;?;;0;0;0;0;0;0;0;0;0
-india;keep;place;;0;0;0;0;0;0;0;0;0
-john;keep;place;'by St. John', an oath;0;0;0;0;0;0;0;0;0
-kaf;keep;person;;0;0;0;0;0;0;0;0;0
-mohammed;keep;person;"the Prophet (profession of faith); a few uses in lane_032 are a king of that name";0;0;0;0;0;0;0;0;0
-monday;keep;?;;0;0;0;0;0;0;0;0;0
-mr;keep;?;;0;0;0;0;0;0;0;0;0
-mrs;keep;person;;0;0;0;0;0;0;0;0;0
+allah;keep;person;;0;0;0;0;0;0;0;0;0
 oh;keep;?;;0;0;0;0;0;0;0;0;0
-paradise;keep;place;;0;0;0;0;0;0;0;0;0
-persia;keep;place;;0;0;0;0;0;0;0;0;0
-providence;keep;place;;0;0;0;0;0;0;0;0;0
-saturday;keep;?;;0;0;0;0;0;0;0;0;0
-suleyman;keep;person;King Solomon as a religious figure (the seal of Suleyman that binds the jinn);0;0;0;0;0;0;0;0;0
-sunday;keep;?;;0;0;0;0;0;0;0;0;0
-wo;keep;?;;0;0;0;0;0;0;0;0;0
-worm;keep;?;the Laidly Worm, a dragon: a creature, not a personal name;0;0;0;0;0;0;0;0;0
 yes;keep;place;;0;0;0;0;0;0;0;0;0
+ah;keep;person;;0;0;0;0;0;0;0;0;0
+mr;keep;?;;0;0;0;0;0;0;0;0;0
+suleyman;keep;person;"King Solomon, a prophet in Islam (the seal that imprisons jinn); add to the robustness-check list";0;0;0;0;0;0;0;0;0
+persia;keep;place;;0;0;0;0;0;0;0;0;0
+arise;keep;person;"an ordinary verb; spaCy tags it as a name";0;0;0;0;0;0;0;0;0
+wo;keep;?;"'Wo to thee' (woe); spaCy reads it as 'will', a stop word";0;0;0;0;0;0;0;0;0
+paradise;keep;place;"religious word; on the robustness-check list";0;0;0;0;0;0;0;0;0
+china;keep;place;;0;0;0;0;0;0;0;0;0
+egypt;keep;place;;0;0;0;0;0;0;0;0;0
+mohammed;keep;person;"the Prophet; on the robustness-check list of religious words";0;0;0;0;0;0;0;0;0
+mrs;keep;?;"a title; removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
+sunday;keep;?;;0;0;0;0;0;0;0;0;0
+friday;keep;?;;0;0;0;0;0;0;0;0;0
+india;keep;place;;0;0;0;0;0;0;0;0;0
+adam;keep;person;"religious figure ('sons of Adam' = humans); add to the robustness-check list";0;0;0;0;0;0;0;0;0
+providence;keep;place;"religious word; on the robustness-check list";0;0;0;0;0;0;0;0;0
+miss;keep;person;a title (Miss Cat-skin), not a name;0;0;0;0;0;0;0;0;0
+monday;keep;?;;0;0;0;0;0;0;0;0;0
+saturday;keep;?;;0;0;0;0;0;0;0;0;0
+hark;keep;?;"interjection; removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
+john;keep;place;"St. John, in oaths; Christian religious content, add to the robustness-check list";0;0;0;0;0;0;0;0;0
+bravo;keep;?;"interjection; removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
+el-islam;keep;?;;0;0;0;0;0;0;0;0;0
+kaf;keep;person;Mount Kaf, a mountain, not a city;0;0;0;0;0;0;0;0;0
+arabic;keep;?;"a language, not a name; kept like Persia and Egypt";0;0;0;0;0;0;0;0;0
