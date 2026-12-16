@@ -13,7 +13,7 @@ Use it from a notebook in notebooks/ like this:
 import pandas as pd
 import re
 import unicodedata
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment 
 
 from src.scraping import PROJECT_ROOT
 
@@ -24,10 +24,25 @@ final_dir = PROJECT_ROOT / "data" / "03_processed"
 # html parsing helpers
 # ---------------------------------------------------------------------------
 
+def own_text(p):
+    """The text of one <p>, without the text of any <p> nested inside it.
+
+    Some pages leave a <p> unclosed, so html.parser puts every later paragraph inside it;
+    taking each paragraph's own text keeps every sentence once.
+    """
+    strings = [s for s in p.find_all(string=True)
+               if not isinstance(s, Comment) and s.find_parent("p") is p]
+    return " ".join(" ".join(strings).split())
+
 def paragraphs_to_text(element):
     """Return the non-empty <p> paragraphs inside a BeautifulSoup element, separated by blank lines."""
-    paragraphs = [" ".join(p.get_text(" ").split()) for p in element.find_all("p")]
+    paragraphs = [own_text(p) for p in element.find_all("p")]
     return "\n\n".join(p for p in paragraphs if p)
+
+def text_outside_paragraphs(element):
+    """Text inside the element that is not in any <p>: paragraphs_to_text leaves it out."""
+    return [" ".join(s.split()) for s in element.find_all(string=True)
+            if not isinstance(s, Comment) and s.strip() and s.find_parent("p") is None]
 
 def extract_kunos(html):
     """Return the story text of one Kúnos chapter page."""
