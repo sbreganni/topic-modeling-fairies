@@ -1,0 +1,9 @@
+﻿,top_words,distinctive_words,kind,best match other side,similarity,matched,share in muslim tales (%),share in christian tales (%),closest joint topic,joint similarity,joint verdict
+MU0,"man, brother, god, house, master, girl, sheikh, exclaim","man, brother, god, master, house, sheikh",theme,CH5,0.1,this side only,13.4,5.9,5: Lane: court and households,0.5,collection
+MU1,"princess, king, prince, man, horse, make, wife, wish","princess, prince, king, horse, dervish, beg",theme,CH4,0.15,this side only,16.0,26.5,"2: princes, princesses and wishes (Lang-led)",0.91,not every tradition
+MU2,"king, girl, youth, prince, giant, palace, woman, son","youth, girl, giant, palace, king, prince",collection,CH1,0.32,shared,26.5,36.1,"1: princes, palaces and quests (Kunos-led)",0.89,not every tradition
+MU3,"caliph, woman, merchant, slave, lady, old, gold, piece","caliph, merchant, slave, lady, woman, love",theme,CH5,0.18,this side only,8.6,9.8,5: Lane: court and households,0.39,collection
+MU4,"man, ship, island, sea, tree, captain, snake, life","ship, island, sea, captain, snake, sail",theme,CH0,0.27,this side only,11.6,11.5,3: sea voyages and fishermen,0.63,shared
+MU5,"god, hand, night, rise, sit, remain, heart, eat","god, hand, uncle, weep, remain, heart",collection,CH5,0.12,this side only,10.2,4.6,5: Lane: court and households,0.66,collection
+MU6,"king, vizier, son, father, god, man, city, enter","king, vizier, son, father, god, city",collection,CH1,-0.04,this side only,11.1,3.2,5: Lane: court and households,0.53,collection
+MU7,"fisherman, fish, god, efreet, king, net, sea, girl","fisherman, fish, efreet, god, net, sea",single tale,CH5,0.01,this side only,2.6,2.4,3: sea voyages and fishermen,0.46,shared

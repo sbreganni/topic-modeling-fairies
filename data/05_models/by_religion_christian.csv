@@ -1,0 +1,9 @@
+﻿,top_words,distinctive_words,kind,best match other side,similarity,matched,share in christian tales (%),share in muslim tales (%),closest joint topic,joint similarity,joint verdict
+CH0,"little, child, eat, witch, tailor, giant, man, fall","little, witch, tailor, child, eat, forest",collection,MU4,0.27,this side only,10.4,11.8,"0: giants, ogres and witches",0.68,shared
+CH1,"king, prince, girl, sister, old, son, beautiful, love","prince, sister, girl, love, tiny, beautiful",theme,MU2,0.32,shared,12.1,15.3,"1: princes, palaces and quests (Kunos-led)",0.48,not every tradition
+CH2,"giant, fox, bird, king, man, wife, brother, lady","giant, fox, bird, lady, farmer, wife",theme,MU4,0.13,this side only,9.5,11.4,"0: giants, ogres and witches",0.4,shared
+CH3,"king, man, little, wife, youth, daughter, want, boy","man, wife, little, castle, youth, boy",theme,MU2,0.03,this side only,12.9,19.4,"4: kings, poverty and home (European)",0.35,christian
+CH4,"king, little, queen, old, home, sit, set, beautiful","king, queen, little, cook, dwarf, ride",theme,MU1,0.15,this side only,24.9,21.1,"4: kings, poverty and home (European)",0.78,christian
+CH5,"mother, man, girl, sit, old, woman, house, father","mother, sit, ass, girl, soldier, cat",theme,MU4,0.23,this side only,11.1,12.1,"7: peasants, money and tricksters",0.32,not every tradition
+CH6,"little, mother, bird, bear, house, wolf, tree, run","little, wolf, bear, bird, mother, tree",theme,MU4,0.08,this side only,11.4,3.3,"6: children, mothers and the woods",0.9,not every tradition
+CH7,"fox, man, cake, cow, king, little, want, father","fox, cake, cow, penny, don, pear",theme,MU4,0.18,this side only,7.7,5.6,"7: peasants, money and tricksters",0.51,not every tradition

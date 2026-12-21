@@ -1,6 +1,6 @@
 ﻿religion;tradition;tales;words_median;tokens_median;tokens_mean;tokens_max;tokens_total;share_of_all_tokens
-christian;english;43;1031.0;382.0;436.0;1509;18755;0.097
-christian;german;62;1471.0;515.0;562.0;1260;34858;0.18
+christian;english;43;1031.0;382.0;436.0;1508;18749;0.097
+christian;german;62;1471.0;514.5;562.0;1260;34857;0.18
 christian;italian;30;1544.5;540.0;555.0;1644;16659;0.086
-muslim;arabic;61;2656.0;947.0;1417.0;6309;86430;0.445
+muslim;arabic;61;2656.0;947.0;1416.0;6306;86400;0.445
 muslim;turkish;45;2039.0;793.0;830.0;1823;37341;0.192
