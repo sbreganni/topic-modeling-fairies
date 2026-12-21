@@ -1,6 +1,7 @@
 ﻿name;decision;kind;note;removed;crane;grimm;jacobs;kunos_a;kunos_b;lane;lang;tibbitts
-jack;remove;person;;162;0;0;162;0;0;0;0;0
+jack;remove;person;;239;0;0;239;0;0;0;0;0
 noor-ed-deen;remove;person;;142;0;0;0;0;0;142;0;0
+hans;remove;person;Grimm characters (Hans in Luck, Clever Hans...);119;0;119;0;0;0;0;0;0
 jaafar;remove;person;;102;0;0;0;0;0;102;0;0
 gretel;remove;person;;94;0;94;0;0;0;0;0;0
 ahmed;remove;person;;80;0;0;0;0;19;0;0;61
@@ -19,6 +20,7 @@ tommy;remove;person;;16;0;1;15;0;0;0;0;0
 hindbad;remove;place;"the porter in the Sindbad frame story (Lang); spaCy tags him as a place";14;0;0;0;0;0;0;14;0
 haroon;remove;person;;14;0;0;0;0;0;9;0;5
 mesroor;remove;person;;14;0;0;0;0;0;14;0;0
+arthur;remove;person;King Arthur, a character (Jacobs);13;0;0;13;0;0;0;0;0
 balsora;remove;place;;13;0;0;0;0;0;0;13;0
 kafoor;remove;person;;11;0;0;0;0;0;11;0;0
 shahrazad;remove;person;;11;0;0;0;0;0;11;0;0
@@ -37,27 +39,28 @@ allah;keep;person;;0;0;0;0;0;0;0;0;0
 oh;keep;?;;0;0;0;0;0;0;0;0;0
 yes;keep;place;;0;0;0;0;0;0;0;0;0
 ah;keep;person;;0;0;0;0;0;0;0;0;0
-mr;keep;?;;0;0;0;0;0;0;0;0;0
-suleyman;keep;person;"King Solomon, a prophet in Islam (the seal that imprisons jinn); add to the robustness-check list";0;0;0;0;0;0;0;0;0
+mr;keep;?;"a title; removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
+suleyman;keep;person;"King Solomon, a prophet in Islam (the seal that imprisons jinn); on the robustness-check list";0;0;0;0;0;0;0;0;0
 persia;keep;place;;0;0;0;0;0;0;0;0;0
 arise;keep;person;"an ordinary verb; spaCy tags it as a name";0;0;0;0;0;0;0;0;0
 wo;keep;?;"'Wo to thee' (woe); spaCy reads it as 'will', a stop word";0;0;0;0;0;0;0;0;0
 paradise;keep;place;"religious word; on the robustness-check list";0;0;0;0;0;0;0;0;0
 china;keep;place;;0;0;0;0;0;0;0;0;0
+mrs;keep;person;"a title (Mrs Fox, Mrs Vinegar); removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
 egypt;keep;place;;0;0;0;0;0;0;0;0;0
 mohammed;keep;person;"the Prophet; on the robustness-check list of religious words";0;0;0;0;0;0;0;0;0
-mrs;keep;?;"a title; removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
 sunday;keep;?;;0;0;0;0;0;0;0;0;0
 friday;keep;?;;0;0;0;0;0;0;0;0;0
 india;keep;place;;0;0;0;0;0;0;0;0;0
-adam;keep;person;"religious figure ('sons of Adam' = humans); add to the robustness-check list";0;0;0;0;0;0;0;0;0
+adam;keep;person;"religious figure ('sons of Adam' = humans); on the robustness-check list";0;0;0;0;0;0;0;0;0
 providence;keep;place;"religious word; on the robustness-check list";0;0;0;0;0;0;0;0;0
-miss;keep;person;a title (Miss Cat-skin), not a name;0;0;0;0;0;0;0;0;0
 monday;keep;?;;0;0;0;0;0;0;0;0;0
-saturday;keep;?;;0;0;0;0;0;0;0;0;0
 hark;keep;?;"interjection; removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
-john;keep;place;"St. John, in oaths; Christian religious content, add to the robustness-check list";0;0;0;0;0;0;0;0;0
+saturday;keep;?;;0;0;0;0;0;0;0;0;0
 bravo;keep;?;"interjection; removed as a stop word in tokens.ipynb";0;0;0;0;0;0;0;0;0
+john;keep;place;"St. John, in oaths; Christian religious content, on the robustness-check list";0;0;0;0;0;0;0;0;0
+england;keep;place;a country, kept like Persia and Egypt;0;0;0;0;0;0;0;0;0
 el-islam;keep;?;;0;0;0;0;0;0;0;0;0
+fee;keep;?;"from 'Fee-fi-fo-fum' (Jacobs), not a name; fee and fum should be stop words in tokens.ipynb, like fo";0;0;0;0;0;0;0;0;0
 kaf;keep;person;Mount Kaf, a mountain, not a city;0;0;0;0;0;0;0;0;0
 arabic;keep;?;"a language, not a name; kept like Persia and Egypt";0;0;0;0;0;0;0;0;0
