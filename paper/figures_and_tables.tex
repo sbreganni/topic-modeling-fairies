@@ -1,0 +1,170 @@
+% Figures and tables for the paper, with draft captions.
+% Generated files: figures/*.pdf and tables/*.tex, made by
+% notebooks/modelling/lda_06_paper_outputs.ipynb from the saved results in data/05_models/.
+% Paths are relative to the main .tex file in paper/. Needs preamble.tex.
+% Order: main text first, then the appendix tables (alpha, word lists).
+
+% ---------------------------------------------------------------- data
+\begin{table}[tbp]
+  \centering
+  \caption{Corpus. Number of tales, median number of tokens per tale after preprocessing, and
+    share of all 194,006 tokens, per tradition and collection. Rows in italics are the totals of
+    traditions with more than one collection. Kunos: \emph{Forty-Four Turkish Fairy Tales}; Kunos
+    (Bain): one tale from \emph{Turkish Fairy Tales and Folk Tales}, translated by R.~N.~Bain.}
+  \label{tab:corpus}
+  \small
+  \input{tables/tab_corpus.tex}
+\end{table}
+
+% ---------------------------------------------------------------- choosing K
+\begin{figure}[tbp]
+  \centering
+  \includegraphics{figures/fig_k_sweep.pdf}
+  \caption{Choosing the number of topics. Coherence (NPMI), diversity and stability of the joint
+    model for $K = 5$--$20$, mean $\pm$ one standard deviation over 10 seeds; higher is better
+    for all three. The dashed line marks the chosen $K = 12$.}
+  \label{fig:k-sweep}
+\end{figure}
+
+% ---------------------------------------------------------------- the topics
+\begin{table}[tbp]
+  \centering
+  \caption{Topics of the joint model ($K = 12$, $\alpha = 1/K$, the most stable of 10 seeds).
+    Kind: \emph{collection} if over 80\% of the topic's words come from one collection,
+    otherwise \emph{theme}. Main collection: the collection that contributes most of the topic's
+    words, with its share; Muslim share: share of the topic's words in Muslim tales; Stab.: mean
+    cosine similarity of the topic to its matched topics in the models of the other nine seeds.}
+  \label{tab:topics}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \input{tables/tab_topics.tex}
+\end{table}
+
+\begin{table}[tbp]
+  \centering
+  \caption{Topic shares by religion. Mean share of a tale (\%) per tradition, and the Muslim
+    $-$ Christian difference in percentage points (each religion is the mean of its traditions)
+    with a bootstrap 95\% confidence interval. Pairs: how many of the six Christian--Muslim
+    tradition pairs differ clearly in the direction of the difference. Verdicts as in
+    Figure~\ref{fig:topic-differences}; collection topics are not compared.}
+  \label{tab:religions}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \input{tables/tab_religions.tex}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics{figures/fig_tradition_shares.pdf}
+  \caption{Topic shares by tradition. Mean share of a tale (\%) given to each topic of the joint
+    model, per tradition; darker cells are larger shares, on one scale for the whole figure.
+    Topics 5 and 9 are collection topics.}
+  \label{fig:tradition-shares}
+\end{figure}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics{figures/fig_topic_differences.pdf}
+  \caption{Theme topics: Muslim $-$ Christian difference in the mean share of a tale, with
+    bootstrap 95\% confidence intervals (tales resampled within each tradition). Verdict:
+    \emph{Muslim} or \emph{Christian} if the interval excludes zero and all six Christian--Muslim
+    tradition pairs differ clearly in the same direction; \emph{not every tradition} if the
+    interval excludes zero but at least one pair does not; \emph{shared} if the interval
+    includes zero.}
+  \label{fig:topic-differences}
+\end{figure}
+
+% ---------------------------------------------------------------- checks
+\begin{table}[tbp]
+  \centering
+  \caption{Robustness of the verdicts. For each check, the number of runs that return the main
+    model's verdict, out of all runs and, in brackets, out of the runs where the topic was found
+    again (a matched topic with cosine similarity $\geq 0.5$). Seeds: the 10 seeds at $K = 12$;
+    $K = 10$, $K = 14$ and Chunks (tales over 2,000 tokens cut into chunks of about 1,000):
+    3 seeds each; Balanced: 3 random samples with Muslim chunks dropped until both religions have
+    the same number of tokens; No religious words: the words of Table~\ref{tab:word-lists}B
+    removed. Robust: the verdict holds in at least 8 of 10 seeds and in at least 2 of 3 runs of
+    every other check, counted over all runs.}
+  \label{tab:checks}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \input{tables/tab_checks.tex}
+\end{table}
+
+% ---------------------------------------------------------------- themes
+\begin{table}[tbp]
+  \centering
+  \caption{Themes measured with word lists. Mean number of the list's words per 1,000 tokens,
+    per tradition; difference, pairs and verdict as in Table~\ref{tab:religions}. Expected: the
+    side the theme was expected in, fixed before the analysis; Supp.: the verdict matches the
+    expectation; Uses: occurrences of the list's words in the whole corpus (a rare list can be
+    \emph{shared} for lack of data). The lists are in Table~\ref{tab:word-lists}A.}
+  \label{tab:themes}
+  \footnotesize
+  \setlength{\tabcolsep}{2.3pt}
+  \input{tables/tab_themes.tex}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics{figures/fig_theme_differences.pdf}
+  \caption{Themes: Muslim $-$ Christian difference in words per 1,000 tokens, with bootstrap
+    95\% confidence intervals, the side each theme was expected in, and the verdict (defined as
+    in Figure~\ref{fig:topic-differences}). An expectation is supported when the verdict matches
+    it.}
+  \label{fig:theme-differences}
+\end{figure}
+
+% ---------------------------------------------------------------- separate models
+\begin{table}[tbp]
+  \centering
+  \caption{Separate models for each religion ($K = 8$ each). For each topic: its six most
+    distinctive words (largest excess over the corpus-wide word distribution), the most similar
+    topic of the other religion's model with their centred cosine similarity (threshold for a
+    shared theme: 0.32, Figure~\ref{fig:similarity}), and the most similar topic of the joint
+    model with its similarity and its verdict (Table~\ref{tab:religions}).}
+  \label{tab:separate-models}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \input{tables/tab_separate_models.tex}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics{figures/fig_similarity.pdf}
+  \caption{Similarity of the topics of separate models for the Christian tales (rows) and the
+    Muslim tales (columns): cosine similarity of their word distributions after subtracting the
+    corpus-wide distribution (0 = unrelated; negative values are shaded as 0). Labels give each
+    topic's four most distinctive words. The bold, outlined cell reaches the threshold of 0.32,
+    the lower quartile of the similarity of a topic with itself refitted with other seeds: the
+    only Christian--Muslim pair that counts as a shared theme.}
+  \label{fig:similarity}
+\end{figure}
+
+% ---------------------------------------------------------------- appendix
+% NOTE: this comparison was run at K = 10 (sweep_alpha_k10.csv), before K = 12 was chosen; no
+% comparison at K = 12 was saved. If lda_01_settings.ipynb is rerun, it saves sweep_alpha_k12.csv,
+% lda_06 then uses it, and this caption must be changed.
+\begin{table}[tbp]
+  \centering
+  \caption{Choice of the prior $\alpha$. Coherence, diversity, stability and perplexity of the
+    joint model for four values of $\alpha$, mean (SD) over 10 seeds, at $K = 10$ (the comparison
+    was run before $K = 12$ was chosen). The model uses scikit-learn's default, $\alpha = 1/K$.}
+  \label{tab:alpha}
+  \small
+  \input{tables/tab_alpha.tex}
+\end{table}
+
+% NOTE: panel E is the list saved in lda_settings.json and used by every model. It has "approac"
+% (a typo for "approach"), so "approach" was not removed and is in the vocabulary.
+\begin{table}[tbp]
+  \centering
+  \caption{Word lists. A: the theme lists, with the side each theme was expected in. B: the
+    religious words removed in the robustness check. C: words replaced by a common word before
+    modelling, so that topics reflect content rather than each translator's vocabulary. D: stop
+    words added to scikit-learn's English list. E: generic storytelling words removed before
+    fitting.}
+  \label{tab:word-lists}
+  \footnotesize
+  \input{tables/tab_word_lists.tex}
+\end{table}

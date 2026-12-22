@@ -1,0 +1,15 @@
+% Packages needed by figures_and_tables.tex. \input{preamble} after \documentclass{article}.
+% The figures are drawn at 6.3 in (16 cm) wide, the text width of A4 with 2.5 cm margins, and are
+% included unscaled so their fonts stay 8-9 pt. With other margins, change geometry here, or
+% scale the figures (\includegraphics[width=\textwidth]{...}) at the cost of their font size.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{graphicx}          % figures (PDF)
+\usepackage{booktabs}          % \toprule, \midrule, \cmidrule, \bottomrule
+\usepackage{array}             % >{\raggedright\arraybackslash}p{...} columns
+\usepackage{tabularx}          % full-width tables with wrapping X columns
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf, skip=4pt}
+\captionsetup[table]{position=top}
